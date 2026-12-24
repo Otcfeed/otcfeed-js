@@ -1,0 +1,56 @@
+{
+  "name": "otcfeed",
+  "version": "0.2.0",
+  "description": "Official JavaScript and TypeScript client for the OTCFeed market-data API: 1-minute OTC and forex candles, payouts, indicators and a live price stream.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "scripts": {
+    "test": "node --test test/client.test.js"
+  },
+  "keywords": [
+    "otcfeed",
+    "otc",
+    "forex",
+    "market-data",
+    "candles",
+    "ohlc",
+    "payouts",
+    "indicators",
+    "backtesting",
+    "api-client",
+    "typescript",
+    "sse"
+  ],
+  "author": "OTCFeed Team <support@otcfeed.com> (https://otcfeed.com)",
+  "license": "MIT",
+  "homepage": "https://otcfeed.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/otcfeed/otcfeed-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/otcfeed/otcfeed-js/issues",
+    "email": "support@otcfeed.com"
+  },
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  }
+}
